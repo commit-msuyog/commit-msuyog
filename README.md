@@ -24,7 +24,7 @@
 
 <br>
 
-<img src="./images/runing.gif" height="40" alt="running animation">
+<img src="./images/run.gif" height="40" alt="running animation">
 
 <p>
   not here to look impressive.<br>
