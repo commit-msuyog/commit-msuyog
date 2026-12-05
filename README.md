@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/radhakrishna.jpg" width="700" alt="Radha Krishna">
+  <img src="./images/sitting.jpg" width="700" alt="Radha Krishna">
 </p>
 
 <div align="center">
@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
   </a>
   &emsp;
-  <a href="https://thesuyog.in">
+  <a href="https://www.thesuyog.in">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 </p>
