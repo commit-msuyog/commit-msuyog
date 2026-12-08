@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="./images/sitting.jpg" width="700" alt="Radha Krishna">
+  <img src="./images/sitting.jpg" width="600" alt="image">
 </p>
 
 <div align="center">
 
 <img src="./images/hy.gif" width="400" alt="hey, i'm suyog">
 
-<p>b.tech cse student · learning how intelligent systems work by building them</p>
+<p>b.tech cse (ai & ml) student · learning how intelligent systems work by building them</p>
 
 <p>
   <a href="https://www.linkedin.com/in/suyog01/">
