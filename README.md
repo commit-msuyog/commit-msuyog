@@ -1,34 +1,27 @@
-<p align="center">
-  <img src="./images/sitting.jpg" width="600" alt="image">
-</p>
-
 <div align="center">
+  <img src="./images/jessejane.jpg" width="720" alt="img" />
+  <br /><br />
+  <img src="https://readme-typing-svg.vercel.app?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=440&lines=hey%2C+i'm+suyog;currently+building+something;probably+debugging+something" alt="Typing SVG" />
 
-<img src="./images/hy.gif" width="400" alt="hey, i'm suyog">
-
-<p>b.tech cse (ai & ml) student · learning how intelligent systems work by building them</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/suyog01/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  &emsp;
-  <a href="mailto:suyogverma0057@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  &emsp;
-  <a href="https://www.thesuyog.in">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio">
-  </a>
-</p>
-
-<br>
-
-<img src="./images/run.gif" height="40" alt="running animation">
-
-<p>
-  not here to look impressive.<br>
-  here to build, learn, and contribute.
-</p>
-
+  <p>
+    <a href="https://thesuyog.in"><code>portfolio</code></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/suyog01/"><code>linkedin</code></a>
+    &nbsp;·&nbsp;
+    <a href="mailto:suyogverma0057@gmail.com"><code>email</code></a>
+  </p>
 </div>
+
+<br />
+
+```yaml
+# a little update from my side
+
+studying: b.tech cse · ai & ml
+
+into:
+  - intelligent systems
+  - building things
+  - figuring things out
+
+open_to: new opportunities & collaborations
