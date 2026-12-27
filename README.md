@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./images/jessejane.jpg" width="720" alt="img" />
+  
   <br /><br />
   <img src="https://readme-typing-svg.vercel.app?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=440&lines=hey%2C+i'm+suyog;currently+building+something;probably+debugging+something" alt="Typing SVG" />
 
