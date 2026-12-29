@@ -10,6 +10,10 @@
     &nbsp;·&nbsp;
     <a href="mailto:suyogverma0057@gmail.com"><code>email</code></a>
   </p>
+
+  <p>
+  <a href="./assets/Suyog_s_Resume.pdf"><code>&nbsp;↓ My Resume&nbsp;</code></a>
+  </p>
 </div>
 
 <br />
